@@ -1,0 +1,2 @@
+# 此文件用于保持Storage文件夹被git跟踪
+# 实际的音频文件会被.gitignore忽略
